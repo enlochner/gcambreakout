@@ -13,6 +13,14 @@ dataFileFolder <- paste0(getwd(),"/inst/extras")
 mapping_modules <- tibble::tribble(
 ~"module", ~"gcam_version",~"folder", ~"extension",~"error",
 #..............................................................................................
+# Chunks needed for GCAM 8.0
+#.............................................................................................
+"zaglu_L100.FAO_SUA_PrimaryEquivalent_breakout_gcamv8p0","8.0","R",".R","-",
+"zaglu_L124.LC_R_UnMgd_Yh_GLU_breakout_gcamv8p0","8.0","R",".R","-",
+"zaglu_L125.LC_tot_breakout_gcamv8p0","8.0","R",".R","-",
+"zaglu_L2231.land_input_3_irr_breakout_gcamv8p0","8.0","R",".R","-",
+"zemissions_L112.ceds_ghg_en_R_S_T_Y_breakout_gcamv8p0","8.0","R",".R","-",
+#..............................................................................................
 # Chunks needed for GCAM 7.0
 #.............................................................................................
 "zaglu_L124.LC_R_UnMgd_Yh_GLU_breakout_gcamv7p0","7.0","R",".R","-",
@@ -109,6 +117,25 @@ usethis::use_data(mapping_modules_subregions, version=3, overwrite=T)
 #-------------------
 # Replace gcamdatasystem module templates
 #-------------------
+
+#............................................
+# GCAM v 8.0
+#............................................
+
+template_zaglu_L100.FAO_SUA_PrimaryEquivalent_breakout_gcamv8p0 <- readr::read_lines(paste0(dataFileFolder,"/zaglu_L100.FAO_SUA_PrimaryEquivalent_breakout_gcamv8p0.R"))
+use_data(template_zaglu_L100.FAO_SUA_PrimaryEquivalent_breakout_gcamv8p0, version=3, overwrite=T)
+
+template_zaglu_L124.LC_R_UnMgd_Yh_GLU_breakout_gcamv8p0 <- readr::read_lines(paste0(dataFileFolder,"/zaglu_L124.LC_R_UnMgd_Yh_GLU_breakout_gcamv8p0.R"))
+use_data(template_zaglu_L124.LC_R_UnMgd_Yh_GLU_breakout_gcamv8p0, version=3, overwrite=T)
+
+template_zaglu_L125.LC_tot_breakout_gcamv8p0 <- readr::read_lines(paste0(dataFileFolder,"/zaglu_L125.LC_tot_breakout_gcamv8p0.R"))
+use_data(template_zaglu_L125.LC_tot_breakout_gcamv8p0, version=3, overwrite=T)
+
+template_zaglu_L2231.land_input_3_irr_breakout_gcamv8p0 <- readr::read_lines(paste0(dataFileFolder,"/zaglu_L2231.land_input_3_irr_breakout_gcamv8p0.R"))
+use_data(template_zaglu_L2231.land_input_3_irr_breakout_gcamv8p0, version=3, overwrite=T)
+
+template_zemissions_L112.ceds_ghg_en_R_S_T_Y_breakout_gcamv8p0 <- readr::read_lines(paste0(dataFileFolder,"/zemissions_L112.ceds_ghg_en_R_S_T_Y_breakout_gcamv8p0.R"))
+use_data(template_zemissions_L112.ceds_ghg_en_R_S_T_Y_breakout_gcamv8p0, version=3, overwrite=T)
 
 #............................................
 # GCAM v 7.0
