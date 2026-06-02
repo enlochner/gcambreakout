@@ -17,7 +17,7 @@
 breakout_regions <- function(gcamdataFolder = NULL,
                      regionsNew = NULL,
                      countriesNew = NULL,
-                     gcam_version = "8.0") {
+                     gcam_version = "9.0") {
 
   # gcamdataFolder = NULL
   # regionsNew = NULL
@@ -59,14 +59,14 @@ breakout_regions <- function(gcamdataFolder = NULL,
                     file_A23.subsector_interp_R, file_energy_A_regions, file_offshore_wind_potential_scaler,
                     file_EPA_country_map)
 
-  if(!any(gcam_version %in% c("8.0","7.0","6.0","5.4"))){
+  if(!any(gcam_version %in% c("9.0","8.0","7.0","6.0","5.4"))){
     rlang::warn(paste0("gcam_version picked: ", gcam_version, "is not available in this version of gcambreakout."))
-    rlang::warn(paste0("Please pick from the following versions: '5.4', '6.0', '7.0', '8.0'"))
-    rlang::warn(paste0("Setting to: '8.0'"))
+    rlang::warn(paste0("Please pick from the following versions: '5.4', '6.0', '7.0', '8.0', '9.0'"))
+    rlang::warn(paste0("Setting to: '9.0'"))
   }
 
-  # Files for Version 6.0, 7.0 & 8.0
-  if(any(gcam_version %in% c('8.0','7.0','6.0'))){
+  # Files for Version 6.0, 7.0, 8.0 & 9.0
+  if(any(gcam_version %in% c('9.0','8.0','7.0','6.0'))){
     # Files need to be updated in GCAM 6.0
     file_A323.inc_elas_parameter = paste(gcamdataFolder,"/inst/extdata/socioeconomics/A323.inc_elas_parameter.csv",sep = "")
     file_A326.inc_elas_parameter = paste(gcamdataFolder,"/inst/extdata/socioeconomics/A326.inc_elas_parameter.csv",sep = "")
@@ -75,8 +75,8 @@ breakout_regions <- function(gcamdataFolder = NULL,
     file_list <- append(file_list, temp_file_list)
   }
 
-  # Files for Version 7.0 & 8.0
-  if(any(gcam_version %in% c('8.0','7.0'))){
+  # Files for Version 7.0, 8.0 & 9.0
+  if(any(gcam_version %in% c('9.0','8.0','7.0'))){
     file_WSA_gcam_mapping = paste(gcamdataFolder,"/inst/extdata/energy/mappings/WSA_gcam_mapping.csv",sep = "")
     file_GCAM_region_pipeline_bloc_export = paste(gcamdataFolder,"/inst/extdata/energy/GCAM_region_pipeline_bloc_export.csv",sep = "")
     file_GCAM_region_pipeline_bloc_import = paste(gcamdataFolder,"/inst/extdata/energy/GCAM_region_pipeline_bloc_import.csv",sep = "")

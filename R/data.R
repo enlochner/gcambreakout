@@ -528,6 +528,76 @@
 "template_zchunk_batch_hydrogen_xml_breakout_gcamv6p0"
 
 #-----------------
+# GCAM 9.0
+#-----------------
+
+#' Template for template_zaglu_L100.FAO_SUA_PrimaryEquivalent_breakout_gcamv9p0
+#'
+#' @source created by EL
+#' @format R script
+#' @examples
+#' \dontrun{
+#'  library(gcambreakout);
+#'  gcambreakout::template_zaglu_L100.FAO_SUA_PrimaryEquivalent_breakout_gcamv9p0
+#' }
+"template_zaglu_L100.FAO_SUA_PrimaryEquivalent_breakout_gcamv9p0"
+
+#' Template for template_zaglu_L124.LC_R_UnMgd_Yh_GLU_breakout_gcamv9p0
+#'
+#' @source created by EL
+#' @format R script
+#' @examples
+#' \dontrun{
+#'  library(gcambreakout);
+#'  gcambreakout::template_zaglu_L124.LC_R_UnMgd_Yh_GLU_breakout_gcamv9p0
+#' }
+"template_zaglu_L124.LC_R_UnMgd_Yh_GLU_breakout_gcamv9p0"
+
+#' Template for template_zaglu_L125.LC_tot_breakout_gcamv9p0
+#'
+#' @source created by EL
+#' @format R script
+#' @examples
+#' \dontrun{
+#'  library(gcambreakout);
+#'  gcambreakout::template_zaglu_L125.LC_tot_breakout_gcamv9p0
+#' }
+"template_zaglu_L125.LC_tot_breakout_gcamv9p0"
+
+#' Template for template_zaglu_L2231.land_input_3_irr_breakout_gcamv9p0
+#'
+#' @source created by EL
+#' @format R script
+#' @examples
+#' \dontrun{
+#'  library(gcambreakout);
+#'  gcambreakout::template_zaglu_L2231.land_input_3_irr_breakout_gcamv9p0
+#' }
+"template_zaglu_L2231.land_input_3_irr_breakout_gcamv9p0"
+
+#' Template for template_zemissions_L112.ceds_ghg_en_R_S_T_Y_breakout_gcamv9p0
+#'
+#' @source created by EL
+#' @format R script
+#' @examples
+#' \dontrun{
+#'  library(gcambreakout);
+#'  gcambreakout::template_zemissions_L112.ceds_ghg_en_R_S_T_Y_breakout_gcamv9p0
+#' }
+"template_zemissions_L112.ceds_ghg_en_R_S_T_Y_breakout_gcamv9p0"
+
+#' Template for template_zsocio_L100.NationalAccounts_breakout_gcamv9p0
+#'
+#' @source created by EL
+#' @format R script
+#' @examples
+#' \dontrun{
+#'  library(gcambreakout);
+#'  gcambreakout::template_zsocio_L100.NationalAccounts_breakout_gcamv9p0
+#' }
+"template_zsocio_L100.NationalAccounts_breakout_gcamv9p0"
+
+#-----------------
 # GCAM 8.0
 #-----------------
 
@@ -585,6 +655,17 @@
 #'  gcambreakout::template_zemissions_L112.ceds_ghg_en_R_S_T_Y_breakout_gcamv8p0
 #' }
 "template_zemissions_L112.ceds_ghg_en_R_S_T_Y_breakout_gcamv8p0"
+
+#' Template for template_zsocio_L100.NationalAccounts_breakout_gcamv8p0
+#'
+#' @source created by EL
+#' @format R script
+#' @examples
+#' \dontrun{
+#'  library(gcambreakout);
+#'  gcambreakout::template_zsocio_L100.NationalAccounts_breakout_gcamv8p0
+#' }
+"template_zsocio_L100.NationalAccounts_breakout_gcamv8p0"
 
 #-----------------
 # GCAM 7.0
